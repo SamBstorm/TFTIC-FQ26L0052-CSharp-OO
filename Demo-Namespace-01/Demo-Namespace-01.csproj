@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Demo_Namespace_01</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Exo-Enumeration-JeuDeCarte">
+      <HintPath>..\..\Demos-Enumerations\Exo-Enumeration-JeuDeCarte\bin\Debug\net8.0\Exo-Enumeration-JeuDeCarte.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
