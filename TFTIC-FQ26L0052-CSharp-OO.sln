@@ -15,6 +15,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo-Propriete-02", "Demo-P
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exo-Banque", "Exo-Banque\Exo-Banque.csproj", "{B4AF7443-316D-412D-B3EB-347639921BAC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo-Indexeur-01", "Demo-Indexeur-01\Demo-Indexeur-01.csproj", "{70318A2F-5778-490A-8674-4EEB293CE91D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo-Heritage-01", "Demo-Heritage-01\Demo-Heritage-01.csproj", "{66306FC8-0EDD-43BF-8942-22CE1339B804}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exo-Heritage-01", "Exo-Heritage-01\Exo-Heritage-01.csproj", "{55AA29FD-5158-4B0D-8073-C81E729BB97C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo-PolyMorphisme-01", "Demo-PolyMorphisme-01\Demo-PolyMorphisme-01.csproj", "{E90ECE28-1E05-4011-9BDB-959C3A9E7CED}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +53,22 @@ Global
 		{B4AF7443-316D-412D-B3EB-347639921BAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B4AF7443-316D-412D-B3EB-347639921BAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B4AF7443-316D-412D-B3EB-347639921BAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70318A2F-5778-490A-8674-4EEB293CE91D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70318A2F-5778-490A-8674-4EEB293CE91D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70318A2F-5778-490A-8674-4EEB293CE91D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70318A2F-5778-490A-8674-4EEB293CE91D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66306FC8-0EDD-43BF-8942-22CE1339B804}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66306FC8-0EDD-43BF-8942-22CE1339B804}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66306FC8-0EDD-43BF-8942-22CE1339B804}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66306FC8-0EDD-43BF-8942-22CE1339B804}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55AA29FD-5158-4B0D-8073-C81E729BB97C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55AA29FD-5158-4B0D-8073-C81E729BB97C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55AA29FD-5158-4B0D-8073-C81E729BB97C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55AA29FD-5158-4B0D-8073-C81E729BB97C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E90ECE28-1E05-4011-9BDB-959C3A9E7CED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E90ECE28-1E05-4011-9BDB-959C3A9E7CED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E90ECE28-1E05-4011-9BDB-959C3A9E7CED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E90ECE28-1E05-4011-9BDB-959C3A9E7CED}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
